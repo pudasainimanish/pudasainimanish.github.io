@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manish Pudasaini | Professional Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#131b2e",
+                        "surface-container": "#e7eeff",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-tertiary-container": "#818486",
+                        "surface-container-high": "#dee8ff",
+                        "on-secondary-container": "#57657a",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "tertiary-container": "#191c1e",
+                        "on-primary-container": "#7c839b",
+                        "tertiary": "#000000",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary-fixed": "#191c1e",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#131b2e",
+                        "primary-fixed-dim": "#bec6e0",
+                        "outline": "#76777d",
+                        "on-surface": "#111c2d",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "secondary": "#515f74",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "background": "#f9f9ff",
+                        "surface-tint": "#565e74",
+                        "surface-variant": "#d8e3fb",
+                        "on-background": "#111c2d",
+                        "primary-fixed": "#dae2fd",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#45464d",
+                        "tertiary-fixed": "#e0e3e5",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "inverse-primary": "#bec6e0",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#263143",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "secondary-container": "#d5e3fc",
+                        "surface": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#000000",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c6c6cd",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-md": "2.5rem",
+                        "stack-sm": "1rem",
+                        "stack-lg": "5rem",
+                        "gutter": "2rem",
+                        "margin-x": "2.5rem"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-display": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-display": ["clamp(32px, 5vw, 48px)", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["clamp(24px, 4vw, 32px)", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+            color: #111c2d;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-white dark:bg-slate-900 fixed top-0 left-0 right-0 z-50 border-b border-slate-200 dark:border-slate-800">
+<nav class="flex justify-between items-center h-16 md:h-20 max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8">
+<div class="font-serif text-lg md:text-xl font-bold tracking-tight text-slate-900 dark:text-slate-50">
+                Manish Pudasaini
+            </div>
+<div class="hidden md:flex items-center space-x-6 lg:space-x-8">
+<a class="font-body-md text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors duration-200" href="#about">About</a>
+<a class="font-body-md text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors duration-200" href="#experience">Experience</a>
+<a class="font-body-md text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors duration-200" href="#education">Education</a>
+<a class="font-body-md text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors duration-200" href="#skills">Skills</a>
+<a class="font-body-md text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors duration-200" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-white px-4 md:px-6 py-2 rounded text-sm md:text-base font-body-md font-medium hover:opacity-90 transition-opacity whitespace-nowrap">
+                Download CV
+            </button>
+</nav>
+</header>
+<main class="pt-16 md:pt-20">
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-12 md:py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-gutter items-center">
+<div class="md:col-span-7 space-y-4 md:space-y-stack-sm text-center md:text-left">
+<span class="font-label-caps text-[10px] md:text-label-caps text-on-secondary-container tracking-widest block">MBA CANDIDATE &amp; BUSINESS PROFESSIONAL</span>
+<h1 class="font-headline-display text-headline-display text-on-primary-fixed">Manish Pudasaini</h1>
+<p class="font-body-lg text-base md:text-body-lg text-on-surface-variant max-w-xl mx-auto md:mx-0">
+                        A dedicated management professional with a focus on ethical leadership, financial literacy, and operational excellence within the banking and corporate sectors.
+                    </p>
+<div class="pt-4 md:pt-stack-sm flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+<a class="bg-primary text-white px-8 py-3 rounded text-body-md font-medium text-center" href="#contact">Get In Touch</a>
+<a class="border border-outline text-primary px-8 py-3 rounded text-body-md font-medium text-center" href="#experience">View Portfolio</a>
+</div>
+</div>
+<div class="md:col-span-5 order-first md:order-last">
+<div class="relative aspect-square max-w-[400px] mx-auto md:max-w-none rounded-lg overflow-hidden border-[8px] md:border-[12px] border-white shadow-xl">
+<img alt="Manish Pudasaini Profile" class="w-full h-full object-cover" data-alt="Professional portrait of Manish Pudasaini wearing a blue double-breasted blazer over a light grey kurta, standing confidently against a backdrop of textile rolls." src="https://lh3.googleusercontent.com/aida/ADBb0uh1b9oOaqMy1NqT1NDmWCiM23_5Ug4f9aIxu7R-daXbgbJfoDqrjYbUB46nl6oSIZ6PwYBmyB8LkryE9uR9KbJGTgmLb7iTumE4eU3KLtYVQ4laIeLtOdlpgtCrcU89RXMaoLponOyp6gAudJfEOQTgPlz5-J-mF9LerCQQLM1eCe2kc3Lse7UNqvYvfOLwMSIseHGj3d2WdGed6DkM1oFC-swD5fQvOHK3nDTaSbI6VvPhtwj8oxZEHSVbAZf6GHeLvmbssgB99Ow"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Statement Block (About) -->
+<section class="bg-surface-container-low py-12 md:py-stack-lg" id="about">
+<div class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8">
+<div class="max-w-3xl text-center md:text-left">
+<span class="font-label-caps text-label-caps text-outline block mb-4">PROFESSIONAL SUMMARY</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary-fixed mb-6 md:mb-8">Committed to Financial Integrity and Excellence in Management.</h2>
+<p class="font-body-lg text-base md:text-body-lg text-on-surface-variant leading-relaxed">
+                        Based in the vibrant capital of Kathmandu, I am currently pursuing an MBA at Texas College of Management and IT. My professional journey is driven by a passion for creating value through strategic decision-making and meticulous attention to detail in financial operations. I aspire to contribute to the evolving corporate landscape of Nepal by integrating global management standards with local market insights.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Experience Section (Bento Style) -->
+<section class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-12 md:py-stack-lg" id="experience">
+<div class="flex flex-col md:flex-row justify-between items-center md:items-end mb-8 md:mb-12 gap-4">
+<div class="text-center md:text-left">
+<span class="font-label-caps text-label-caps text-outline block mb-2">CAREER JOURNEY</span>
+<h2 class="font-headline-lg text-headline-lg">Professional Experience</h2>
+</div>
+<div class="text-on-secondary-container font-body-md hidden md:block">
+                    Bank Operations &amp; Customer Relations
+                </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Main Experience Card -->
+<!-- Kumari Capital Card -->
+<div class="md:col-span-2 p-6 md:p-10 bg-white border border-slate-200 rounded-lg">
+<div class="flex flex-col sm:flex-row items-start justify-between mb-6 md:mb-8 gap-4">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">payments</span>
+<h3 class="font-headline-md text-xl md:text-headline-md">Kumari Capital Pvt Ltd</h3>
+</div>
+<p class="font-body-md text-on-secondary-container">Trainee Contract</p>
+</div>
+<span class="bg-surface-container px-3 py-1 text-xs font-semibold rounded self-start sm:self-auto">RECENT</span>
+</div>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-1 bg-primary/20 rounded-full shrink-0"></div>
+<div>
+<h4 class="font-body-md font-semibold text-on-primary-fixed">Capital Market Operations</h4>
+<p class="text-sm md:text-on-surface-variant mt-1">Assisting in portfolio management services and supporting back-office operations for investment banking activities.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-1 bg-primary/20 rounded-full shrink-0"></div>
+<div>
+<h4 class="font-body-md font-semibold text-on-primary-fixed">Financial Analysis &amp; Reporting</h4>
+<p class="text-sm md:text-on-surface-variant mt-1">Contributing to the preparation of periodic financial reports and performing market research to support investment decisions.</p>
+</div>
+</div>
+</div>
+</div><div class="md:col-span-2 p-6 md:p-10 bg-white border border-slate-200 rounded-lg">
+<div class="flex flex-col sm:flex-row items-start justify-between mb-6 md:mb-8 gap-4">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<h3 class="font-headline-md text-xl md:text-headline-md">NIC Asia Bank Limited</h3>
+</div>
+<p class="font-body-md text-on-secondary-container">Internship Program</p>
+</div>
+<span class="px-3 py-1 text-xs font-semibold rounded self-start sm:self-auto">RECENT</span>
+</div>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-1 bg-primary/20 rounded-full shrink-0"></div>
+<div>
+<h4 class="font-body-md font-semibold text-on-primary-fixed">Online Cash &amp; Cheque Deposits</h4>
+<p class="text-sm md:text-on-surface-variant mt-1">Managed critical financial transactions ensuring 100% accuracy in digital record keeping and physical cash management.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-1 bg-primary/20 rounded-full shrink-0"></div>
+<div>
+<h4 class="font-body-md font-semibold text-on-primary-fixed">Customer Service Excellence</h4>
+<p class="text-sm md:text-on-surface-variant mt-1">Facilitated client relations by resolving inquiries and managing front-office operations with professional courtesy.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contextual Detail Card -->
+<div class="md:col-span-1 p-6 md:p-10 bg-primary text-white rounded-lg flex flex-col justify-between min-h-[200px] md:min-h-0">
+<span class="material-symbols-outlined text-3xl md:text-4xl opacity-50">payments</span>
+<div class="mt-4 md:mt-0">
+<h4 class="font-headline-md text-lg md:text-headline-md text-white mb-2">Operational Precision</h4>
+<p class="text-primary-fixed text-xs md:text-sm opacity-80">Developing core competencies in banking logistics, transaction security, and institutional compliance during high-volume bank operations.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-12 md:py-stack-lg border-t border-slate-200" id="education">
+<h2 class="font-headline-lg text-headline-lg mb-8 md:mb-12 text-center">Academic Foundation</h2>
+<div class="space-y-4">
+<!-- MBA -->
+<div class="flex flex-col md:grid md:grid-cols-12 items-center p-6 md:p-8 border border-slate-200 hover:border-primary transition-colors bg-white rounded-lg group text-center md:text-left">
+<div class="md:col-span-2 text-on-primary-fixed font-semibold mb-2 md:mb-0">PRESENT</div>
+<div class="md:col-span-7 py-2 md:py-0">
+<h3 class="font-headline-md text-lg md:text-headline-md">Texas College of Management and IT</h3>
+<p class="font-body-md text-on-surface-variant">Masters in Business Administration (MBA)</p>
+</div>
+<div class="md:col-span-3 md:text-right mt-4 md:mt-0">
+<span class="bg-surface-container text-on-primary-container px-4 py-1 rounded-full text-xs md:text-sm font-medium">In Progress</span>
+</div>
+</div>
+<!-- BBA -->
+<div class="flex flex-col md:grid md:grid-cols-12 items-center p-6 md:p-8 border border-slate-200 hover:border-primary transition-colors bg-white rounded-lg group text-center md:text-left">
+<div class="md:col-span-2 text-on-primary-fixed font-semibold mb-2 md:mb-0">GRADUATED</div>
+<div class="md:col-span-7 py-2 md:py-0">
+<h3 class="font-headline-md text-lg md:text-headline-md">Texas College of Management and IT</h3>
+<p class="font-body-md text-on-surface-variant">Bachelors in Business Administration (BBA)</p>
+</div>
+<div class="md:col-span-3 md:text-right mt-4 md:mt-0">
+<span class="font-headline-md text-lg md:text-primary">3.36 CGPA</span>
+</div>
+</div>
+<!-- Intermediate -->
+<div class="flex flex-col md:grid md:grid-cols-12 items-center p-6 md:p-8 border border-slate-200 hover:border-primary transition-colors bg-white rounded-lg group text-center md:text-left">
+<div class="md:col-span-2 text-on-primary-fixed font-semibold mb-2 md:mb-0">COMPLETED</div>
+<div class="md:col-span-7 py-2 md:py-0">
+<h3 class="font-headline-md text-lg md:text-headline-md">Golden Gate International College</h3>
+<p class="font-body-md text-on-surface-variant">Intermediate Level</p>
+</div>
+<div class="md:col-span-3 md:text-right mt-4 md:mt-0">
+<span class="font-headline-md text-lg md:text-on-secondary-container">2.85 CGPA</span>
+</div>
+</div>
+<!-- SEE -->
+<div class="flex flex-col md:grid md:grid-cols-12 items-center p-6 md:p-8 border border-slate-200 hover:border-primary transition-colors bg-white rounded-lg group text-center md:text-left">
+<div class="md:col-span-2 text-on-primary-fixed font-semibold mb-2 md:mb-0">SCHOOL</div>
+<div class="md:col-span-7 py-2 md:py-0">
+<h3 class="font-headline-md text-lg md:text-headline-md">Vidhya Bikash English Secondary School</h3>
+<p class="font-body-md text-on-surface-variant">Secondary Education Examination (SEE)</p>
+</div>
+<div class="md:col-span-3 md:text-right mt-4 md:mt-0">
+<span class="font-headline-md text-lg md:text-on-secondary-container">3.20 CGPA</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="bg-surface-container-low py-12 md:py-stack-lg" id="skills">
+<div class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8">
+<div class="text-center mb-12 md:mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Core Competencies</h2>
+<p class="text-sm md:text-on-surface-variant max-w-xl mx-auto">A strategic blend of soft skills and analytical capabilities honed through academic excellence and practical internship experience.</p>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">chat</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Communication</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">account_balance_wallet</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Financial Literacy</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">analytics</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Decision-making</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">lightbulb</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Problem-solving</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">groups</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Leadership</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">handshake</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Teamwork</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">gavel</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Ethical Decision-making</h4>
+</div>
+<div class="bg-white p-6 md:p-8 border border-slate-100 text-center space-y-3 md:space-y-4 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">schedule</span>
+<h4 class="font-body-md text-sm md:text-base font-semibold">Time Management</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-12 md:py-stack-lg" id="contact">
+<div class="bg-slate-900 text-white rounded-lg overflow-hidden flex flex-col md:flex-row">
+<div class="p-8 md:p-12 md:w-1/2">
+<h2 class="font-headline-lg text-2xl md:text-headline-lg text-white mb-4 md:mb-6">Contact Details</h2>
+<p class="text-slate-400 mb-8 md:mb-10 font-body-md text-sm md:text-base">Available for professional opportunities and academic collaboration. Feel free to reach out through any of the following channels.</p>
+<div class="space-y-6">
+<div class="flex items-start md:items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1 md:mt-0">mail</span>
+<div>
+<p class="text-[10px] md:text-xs uppercase tracking-widest text-slate-500 font-semibold">Email Address</p>
+<a class="text-white hover:text-primary-fixed transition-colors text-sm md:text-base break-all" href="mailto:maneshpudasaini3@gmail.com">maneshpudasaini3@gmail.com</a>
+</div>
+</div>
+<div class="flex items-start md:items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1 md:mt-0">call</span>
+<div>
+<p class="text-[10px] md:text-xs uppercase tracking-widest text-slate-500 font-semibold">Phone Contact</p>
+<p class="text-white text-sm md:text-base">+977-9803306084, 9840031320</p>
+</div>
+</div>
+<div class="flex items-start md:items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1 md:mt-0">location_on</span>
+<div>
+<p class="text-[10px] md:text-xs uppercase tracking-widest text-slate-500 font-semibold">Location</p>
+<p class="text-white text-sm md:text-base">Kathmandu, Nepal</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 min-h-[250px] md:min-h-[400px] relative bg-slate-800">
+<img alt="Office environment" class="w-full h-full object-cover opacity-60" data-alt="Modern corporate office interior with glass walls and professional minimalist furniture in soft moody office lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArNUz8gBWHnqtR9qbHGaXJMUyIL6ePHZa8MnnPc3JFCIkk7-IGLp-mUj3tXN5RN0uBFkOYICBVJFlJGgOnkn9xOj4KV7QC5FKRHoLpTRJMHhBvApieTYFtw6PwPRHzN9RX2z10aNMlFFG8zXxap02snG0QVDl5eI0kYSSrZba3cl3R6Cz76yTRUDlwO9LAEXZH27wIBRVtJN6ksTCC-VJg7ndugQbbWf49vrqfe4sYOYctWI9bXp0r76SK4oTFx8i8dZQLVfVuX8BK"/>
+<div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-l from-slate-900 to-transparent"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 border-t border-slate-800">
+<div class="flex flex-col md:flex-row justify-between items-center py-10 md:py-12 max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 text-center md:text-left">
+<div class="mb-8 md:mb-0">
+<div class="font-serif text-lg font-semibold text-white">Manish Pudasaini</div>
+<p class="text-slate-400 text-sm mt-1">© 2024 Manish Pudasaini. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="text-slate-400 hover:text-white transition-colors cursor-pointer font-body-md text-sm" href="https://linkedin.com">LinkedIn</a>
+<a class="text-slate-400 hover:text-white transition-colors cursor-pointer font-body-md text-sm" href="mailto:maneshpudasaini3@gmail.com">Email</a>
+<a class="text-slate-400 hover:text-white transition-colors cursor-pointer font-body-md text-sm" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>
